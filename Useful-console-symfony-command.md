@@ -3,3 +3,5 @@ php bin/console debug:autowiring --all
 
 все сервисы
 php bin/console debug:container
+
+php bin/console debug:container --parameters
