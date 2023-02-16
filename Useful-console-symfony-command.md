@@ -9,3 +9,6 @@
 
 
 `php bin/console debug:config framework cache`
+
+This shows us all of the functions and filters from Twig
+`php bin/console debug:twig`
