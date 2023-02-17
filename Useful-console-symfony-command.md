@@ -12,3 +12,6 @@
 
 This shows us all of the functions and filters from Twig
 `php bin/console debug:twig`
+
+env vars
+`php bin/console debug:dotenv`
