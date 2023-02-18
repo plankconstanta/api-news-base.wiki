@@ -15,3 +15,7 @@ This shows us all of the functions and filters from Twig
 
 env vars
 `php bin/console debug:dotenv`
+
+работа с secrets
+`php bin/console secrets:list`
+`php bin/console secrets:list --reveal`
