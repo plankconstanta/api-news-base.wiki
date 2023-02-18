@@ -19,3 +19,8 @@ env vars
 работа с secrets
 `php bin/console secrets:list`
 `php bin/console secrets:list --reveal`
+
+
+создать команду
+`php bin/console make:command`, потребуется установить `composer require maker --dev`
+
